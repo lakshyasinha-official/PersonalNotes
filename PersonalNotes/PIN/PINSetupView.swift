@@ -138,7 +138,7 @@ struct PINSetupView: View {
             reset(clearError: true)
         case .confirm:
             if enteredPin == firstPin {
-                KeychainService.shared.savePin(enteredPin)
+                _ = KeychainService.shared.savePin(enteredPin)
                 HapticFeedback.success()
                 if mode == .change {
                     dismiss()
