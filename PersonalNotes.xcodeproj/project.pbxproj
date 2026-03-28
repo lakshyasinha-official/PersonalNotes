@@ -6,13 +6,33 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6A3813312F785A4C00FB2A49 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = FB00000100000000000001FB /* FirebaseAuth */; };
+		6A3813322F785A4C00FB2A49 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = FB00000200000000000002FB /* FirebaseFirestore */; };
+		6A3813332F785A4C00FB2A49 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = FB00000300000000000003FB /* FirebaseStorage */; };
+		6A3813342F785A4C00FB2A49 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = FB00000400000000000004FB /* GoogleSignIn */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		6A3812E52F78563800FB2A49 /* PersonalNotes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PersonalNotes.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6A38137F2F785D5800FB2A49 /* Exceptions for "PersonalNotes" folder in "PersonalNotes" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6A3812E42F78563800FB2A49 /* PersonalNotes */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		6A3812E72F78563800FB2A49 /* PersonalNotes */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6A38137F2F785D5800FB2A49 /* Exceptions for "PersonalNotes" folder in "PersonalNotes" target */,
+			);
 			path = PersonalNotes;
 			sourceTree = "<group>";
 		};
@@ -23,6 +43,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6A3813342F785A4C00FB2A49 /* GoogleSignIn in Frameworks */,
+				6A3813332F785A4C00FB2A49 /* FirebaseStorage in Frameworks */,
+				6A3813322F785A4C00FB2A49 /* FirebaseFirestore in Frameworks */,
+				6A3813312F785A4C00FB2A49 /* FirebaseAuth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +89,10 @@
 			);
 			name = PersonalNotes;
 			packageProductDependencies = (
+				FB00000100000000000001FB /* FirebaseAuth */,
+				FB00000200000000000002FB /* FirebaseFirestore */,
+				FB00000300000000000003FB /* FirebaseStorage */,
+				FB00000400000000000004FB /* GoogleSignIn */,
 			);
 			productName = PersonalNotes;
 			productReference = 6A3812E52F78563800FB2A49 /* PersonalNotes.app */;
@@ -94,6 +122,10 @@
 			);
 			mainGroup = 6A3812DC2F78563800FB2A49;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FB00000500000000000005FB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				FB00000600000000000006FB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 6A3812E62F78563800FB2A49 /* Products */;
 			projectDirPath = "";
@@ -177,7 +209,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -234,7 +266,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -251,8 +283,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W7SGV4B33D;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PersonalNotes/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Folio;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Folio needs camera access to take photos for your notes.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Folio needs access to your photos to add images to your notes.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -282,8 +319,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W7SGV4B33D;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PersonalNotes/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Folio;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Folio needs camera access to take photos for your notes.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Folio needs access to your photos to add images to your notes.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -328,6 +370,48 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FB00000500000000000005FB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+		FB00000600000000000006FB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FB00000100000000000001FB /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FB00000500000000000005FB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		FB00000200000000000002FB /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FB00000500000000000005FB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		FB00000300000000000003FB /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FB00000500000000000005FB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		FB00000400000000000004FB /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FB00000600000000000006FB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 6A3812DD2F78563800FB2A49 /* Project object */;
 }

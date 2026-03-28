@@ -1,24 +1,2 @@
-//
-//  ContentView.swift
-//  PersonalNotes
-//
-//  Created by Lakshya Sinha on 3/29/26.
-//
-
+// Placeholder — app entry point is FolioApp in PersonalNotesApp.swift.
 import SwiftUI
-
-struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
-
-#Preview {
-    ContentView()
-}
